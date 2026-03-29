@@ -1,0 +1,56 @@
+.btn-hover-highlight {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn-hover-highlight:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.bg-darker {
+  background-color: #1a1a1a;
+}
+
+.form-check-input:checked {
+  background-color: #ffc107;
+  border-color: #ffc107;
+}
+
+a.nav-link.active {
+  background-color: #0d6efd;
+}
+
+.overview-table-height {
+  height: calc(100vh - 377px);
+
+  @media (min-width: 576px) { /* sm */
+    height: calc(100vh - 469px);
+  }
+  @media (min-width: 768px) { /* md */
+    height: calc(100vh - 600px);
+  }
+  @media (min-width: 992px) { /* lg */
+    height: calc(100vh - 377px);
+  }
+}
+
+.simplebar-scrollbar {
+  opacity: 0.75;
+}
+
+thead {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.login-card {
+  background-color: rgba(255, 255, 255, 0.40);
+  border: 1px solid rgba(255, 255, 255, 0.40);
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.login-card:hover,
+.login-card:focus-within {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-color: rgba(255, 255, 255, 1);
+}

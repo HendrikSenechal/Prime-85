@@ -1,0 +1,71 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Shoot {
+
+  id             Int        @id @default(autoincrement()) @db.UnsignedInt
+  start          DateTime   @db.DateTime(0)
+  end            DateTime   @db.DateTime(0)
+  details        String     @db.VarChar(225)
+  payment_status String     @db.VarChar(225)
+  commission_id  Int        @db.UnsignedInt
+  user_id        Int        @db.UnsignedInt
+  Commission     Commission @relation(fields: [commission_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "fk_shoot_commission")
+  User           User       @relation(fields: [user_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "fk_shoot_user")
+
+  @@map("shoots")
+}
+
+model Commission {
+
+  id          Int     @id @default(autoincrement()) @db.UnsignedInt
+  name        String  @db.VarChar(225)
+  description String  @db.VarChar(225)
+  type        String  @db.VarChar(225)
+  location    String  @db.VarChar(225)
+  Shoots      Shoot[]
+  client_id   Int     @db.UnsignedInt
+  Client      Client  @relation(fields: [client_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "fk_commission_client")
+
+  @@map("commissions")
+}
+
+model User {
+
+  id           Int     @id @default(autoincrement()) @db.UnsignedInt
+  name         String  @db.VarChar(225)
+  email        String  @db.VarChar(225)
+  password     String  @db.VarChar(225)
+  phone_number String  @db.VarChar(225)
+  role         String  @db.VarChar(225)
+  rate         String  @db.VarChar(225)
+  Shoots       Shoot[]
+
+  @@map("users")
+}
+
+model Client {
+
+  id           Int          @id @default(autoincrement()) @db.UnsignedInt
+  name         String       @db.VarChar(225)
+  email        String       @db.VarChar(225)
+  phone_number String       @db.VarChar(225)
+  address      String       @db.VarChar(225)
+  vat_number   String       @db.VarChar(225)
+  commissions  Commission[]
+
+  @@map("clients")
+}

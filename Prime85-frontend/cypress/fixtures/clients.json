@@ -1,0 +1,21 @@
+
+{
+    "items": [
+        {
+            "id": 1,
+            "name": "Boucquez Events",
+            "email": "info@boucquezevents.be",
+            "phone_number": "32476325486",
+            "address": "Overpoortstraat 96, 9000 Ghent",
+            "vat_number": "1325945459"
+        },
+        {
+            "id": 2,
+            "name": "Gentse Feesten Organisatie",
+            "email": "contact@gentsefeesten.be",
+            "phone_number": "3292654545",
+            "address": "Korenmarkt 1, 9000 Ghent",
+            "vat_number": "0543221789"
+        }
+    ]
+  }

@@ -1,0 +1,55 @@
+{
+  "name": "prime85-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "cypress open"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.0",
+    "@fortawesome/fontawesome-svg-core": "^7.0.0",
+    "@fortawesome/free-brands-svg-icons": "^7.0.0",
+    "@fortawesome/free-regular-svg-icons": "^7.0.0",
+    "@fortawesome/free-solid-svg-icons": "^7.0.0",
+    "@fortawesome/react-fontawesome": "^0.2.3",
+    "axios": "^1.11.0",
+    "formik": "^2.4.6",
+    "libphonenumber-js": "^1.12.10",
+    "react": "^19.1.1",
+    "react-datepicker": "^8.4.0",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.62.0",
+    "react-router": "~6.26.0",
+    "react-router-dom": "~6.26.0",
+    "simplebar": "^6.3.2",
+    "simplebar-react": "^3.3.2",
+    "swr": "^2.3.5",
+    "yup": "^1.7.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@stylistic/eslint-plugin": "^5.2.3",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@types/yup": "^0.32.0",
+    "@vitejs/plugin-react-swc": "^3.11.0",
+    "cypress": "^14.5.4",
+    "eslint": "^9.32.0",
+    "eslint-plugin-cypress": "^5.1.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "vite": "^7.1.0"
+  },
+  "packageManager": "yarn@4.9.2",
+  "engines": {
+    "node": "22.14.0",
+    "yarn": "4.4.0"
+  }
+}
